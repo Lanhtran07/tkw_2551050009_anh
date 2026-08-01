@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+/* sẽ dùng ở buổi 3 */
+
+@theme {
+  --color-brand-600: #7C3AED;
+  --color-ink: #1F2937;
+  --font-display: "Poppins", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --radius-card: 0.875rem;
+}
