@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@theme {
+  --color-white: #FFFFFF;
+  --color-ink: #0A0A0A;
+  --color-ink-soft: #4B4B4B;
+  --color-brand-50:  #FFF1F0;
+  --color-brand-100: #FFDAD8;
+  --color-brand-200: #FFB3AE;
+  --color-brand-300: #FF8078;
+  --color-brand-400: #FF4D42;
+  --color-brand-500: #E10600;
+  --color-brand-600: #C10500;
+  --color-brand-700: #A30500;
+  --color-brand-800: #7A0300;
+  --color-brand-900: #4D0200;
+  --font-display: "Permanent Marker", system-ui, sans-serif;
+  --font-heading: "Permanent Marker", system-ui, sans-serif;
+  --font-accent: "Caveat", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --radius-card: 0.875rem;
+}
+@layer base {
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--color-brand-500);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Sticker-style tag: dashed border, slight rotation, used as the page's signature device */
+  .tag-sticker {
+    @apply inline-flex items-center gap-2 rounded-card border-2 border-dashed border-ink bg-white px-4 py-1.5 font-accent text-xl text-ink;
+    box-shadow: 3px 3px 0 0 var(--color-ink);
+  }
+
+  /* Marker underline accent beneath section eyebrows/headings */
+  .marker-underline {
+    @apply relative inline-block;
+  }
+  .marker-underline::after {
+    content: "";
+    @apply absolute -bottom-1 left-0 h-2 w-full -rotate-1 bg-brand-400/60;
+    z-index: -1;
+  }
+}
