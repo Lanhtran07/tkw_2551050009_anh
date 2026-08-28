@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Contact 4SHOME and connect with the SHOTTIES community."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Tailwind CSS -->
+    <link
+        rel="stylesheet"
+        href="./dist/output.css"
+    >
+
+    <title>4SHOME — CONTACT</title>
+</head>
+
+
+<body class="font-body antialiased">
+
+    <!-- =====================================================
+         HEADER
+         ===================================================== -->
+
+    <header class="sticky top-0 z-50 border-b-2 border-ink bg-white">
+
+        <nav
+            class="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-6 lg:px-8"
+            aria-label="Main navigation"
+        >
+
+            <a
+                href="./index.html"
+                class="shrink-0 font-display text-xl tracking-wide text-brand-500 sm:text-2xl"
+            >
+                4SHOME
+            </a>
+
+
+            <ul
+                class="hidden items-center gap-6 font-heading text-xs uppercase tracking-wide md:flex lg:gap-8"
+            >
+
+                <li>
+                    <a
+                        href="./index.html#members"
+                        class="transition hover:text-brand-500"
+                    >
+                        LNGSHOT
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./index.html#events"
+                        class="transition hover:text-brand-500"
+                    >
+                        ALBUM
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./pricing.html"
+                        class="transition hover:text-brand-500"
+                    >
+                        4SHOBO SHOW
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./pricing.html"
+                        class="transition hover:text-brand-500"
+                    >
+                        4SHOBOIZ
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./contact.html"
+                        class="transition hover:text-brand-500"
+                    >
+                        CONTACT
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <a
+                href="./index.html#join"
+                class="tag-sticker shrink-0 -rotate-2 text-sm"
+            >
+                JOIN SHOTTIES!
+            </a>
+            <button
+                id="dark-mode-toggle"
+                type="button"
+                class="rounded-card border-2 border-ink px-3 py-2 font-heading text-sm uppercase"
+                aria-label="Toggle dark mode"
+                >
+                DARK
+            </button>
+             <!-- Mobile menu toggle -->  
+                <button  
+                    id="mobile-menu-toggle"  
+                    type="button"  
+                    class="rounded-card border-2 border-ink p-2 md:hidden"  
+                    aria-expanded="false"  
+                    aria-controls="mobile-menu"  
+                >  
+                    <span class="sr-only">Open main menu</span>  
+                    <svg  
+                        aria-hidden="true"  
+                        class="h-5 w-5"  
+                        viewBox="0 0 24 24"  
+                        fill="none"  
+                        stroke="currentColor"  
+                        stroke-width="2"  
+                        stroke-linecap="round"  
+                    >  
+                        <line x1="3" y1="6" x2="21" y2="6"></line>  
+                        <line x1="3" y1="12" x2="21" y2="12"></line>  
+                        <line x1="3" y1="18" x2="21" y2="18"></line>  
+                    </svg>  
+                </button>  
+            </div>  
+        </nav>  
+  
+        <!-- Mobile menu panel -->  
+        <div  
+            id="mobile-menu"  
+            class="mobile-menu border-t-2 border-ink bg-white md:hidden"  
+            hidden  
+        >  
+            <ul class="flex flex-col gap-1 px-5 py-4 font-heading text-sm uppercase tracking-wide">  
+                <li><a href="#members" class="mobile-menu-link">LNGSHOT</a></li>  
+                <li><a href="#events" class="mobile-menu-link">ALBUM</a></li>  
+                <li><a href="pricing.html" class="mobile-menu-link">4SHOBO SHOW</a></li>  
+                <li><a href="#community" class="mobile-menu-link">4SHOBOIZ</a></li>
+                <li><a href="contact.html" class="mobile-menu-link">CONTACT</a></li>
+            </ul>  
+        </div>  
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+         ===================================================== -->
+
+    <main>
+
+        <!-- =================================================
+             CONTACT HERO
+             ================================================= -->
+
+        <section
+            aria-labelledby="contact-heading"
+            class="section-divider bg-ink text-white"
+        >
+
+            <div class="section-container">
+
+                <div class="flex flex-col gap-5">
+
+                    <p class="font-accent text-2xl text-brand-300">
+                        TALK TO THE TEAM
+                    </p>
+
+                    <h1
+                        id="contact-heading"
+                        class="font-display text-5xl uppercase leading-tight sm:text-6xl lg:text-7xl"
+                    >
+                        CONTACT
+                        <span class="text-brand-500">US</span>
+                    </h1>
+
+                    <p class="max-w-2xl text-base leading-7 text-white/75">
+                        Have a question, partnership idea, or just want to say
+                        hello? Send a message to the 4SHOME team.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             CONTACT CONTENT
+             ================================================= -->
+
+        <section
+            aria-labelledby="contact-form-heading"
+            class="section-divider bg-white"
+        >
+
+            <div class="section-container">
+
+                <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+
+
+                    <!-- Contact information -->
+
+                    <div class="flex flex-col gap-6">
+
+                        <div class="flex flex-col gap-3">
+
+                            <p class="font-accent text-2xl text-brand-500">
+                                GET IN TOUCH
+                            </p>
+
+                            <h2
+                                id="contact-form-heading"
+                                class="section-heading marker-underline"
+                            >
+                                Let's talk!
+                            </h2>
+
+                        </div>
+
+
+                        <p class="max-w-lg leading-7 text-ink-soft">
+                            Whether you need support, want to collaborate on
+                            an event, or have a fan project to share, our team
+                            is always happy to hear from SHOTTIES.
+                        </p>
+
+
+                        <div class="grid gap-4">
+
+
+                            <!-- Support -->
+
+                            <article class="card">
+
+                                <h3 class="font-heading text-lg uppercase">
+                                    General Support
+                                </h3>
+
+                                <p class="mt-2 text-sm text-ink-soft">
+                                    Questions about SHOTTIES membership,
+                                    events, or the community.
+                                </p>
+
+                                <a
+                                    href="mailto:hello@shotties.vn"
+                                    class="mt-4 inline-block font-heading text-sm text-brand-500 hover:underline"
+                                >
+                                    hello@shotties.vn
+                                </a>
+
+                            </article>
+
+
+                            <!-- Partnership -->
+
+                            <article class="card-brand">
+
+                                <h3 class="font-heading text-lg uppercase">
+                                    Event Partnerships
+                                </h3>
+
+                                <p class="mt-2 text-sm text-ink-soft">
+                                    Interested in working with the SHOTTIES
+                                    community?
+                                </p>
+
+                                <a
+                                    href="mailto:event@shotties.vn"
+                                    class="mt-4 inline-block font-heading text-sm text-brand-500 hover:underline"
+                                >
+                                    event@shotties.vn
+                                </a>
+
+                            </article>
+
+
+                            <!-- Social -->
+
+                            <article class="card">
+
+                                <h3 class="font-heading text-lg uppercase">
+                                    Social Media
+                                </h3>
+
+                                <p class="mt-2 text-sm leading-6 text-ink-soft">
+                                    Follow 4SHOME for the latest LNGSHOT
+                                    updates and fan projects.
+                                </p>
+
+                            </article>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Contact form -->
+
+                    <div class="card-brand">
+
+                        <form
+                            action="#"
+                            method="post"
+                            class="flex flex-col gap-6"
+                        >
+
+                            <!-- Name -->
+
+                            <div>
+
+                                <label
+                                    for="name"
+                                    class="mb-2 block font-heading text-sm uppercase text-ink"
+                                >
+                                    Full Name
+                                </label>
+
+                                <input
+                                    id="name"
+                                    name="name"
+                                    type="text"
+                                    autocomplete="name"
+                                    required
+                                    class="form-input"
+                                >
+
+                            </div>
+
+
+                            <!-- Email -->
+
+                            <div>
+
+                                <label
+                                    for="contact-email"
+                                    class="mb-2 block font-heading text-sm uppercase text-ink"
+                                >
+                                    Email Address
+                                </label>
+
+                                <input
+                                    id="contact-email"
+                                    name="email"
+                                    type="email"
+                                    autocomplete="email"
+                                    required
+                                    class="form-input"
+                                >
+
+                            </div>
+
+
+                            <!-- Topic -->
+
+                            <div>
+
+                                <label
+                                    for="topic"
+                                    class="mb-2 block font-heading text-sm uppercase text-ink"
+                                >
+                                    Topic
+                                </label>
+
+                                <select
+                                    id="topic"
+                                    name="topic"
+                                    required
+                                    class="form-input"
+                                >
+
+                                    <option value="">
+                                        Select a topic
+                                    </option>
+
+                                    <option value="support">
+                                        General Support
+                                    </option>
+
+                                    <option value="partnership">
+                                        Event Partnership
+                                    </option>
+
+                                    <option value="fan-project">
+                                        Fan Project
+                                    </option>
+
+                                    <option value="other">
+                                        Other
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- Message -->
+
+                            <div>
+
+                                <label
+                                    for="message"
+                                    class="mb-2 block font-heading text-sm uppercase text-ink"
+                                >
+                                    Message
+                                </label>
+
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="6"
+                                    required
+                                    class="form-input resize-y"
+                                ></textarea>
+
+                            </div>
+
+
+                            <!-- Checkbox -->
+
+                            <div class="flex items-start gap-3">
+
+                                <input
+                                    id="newsletter-consent"
+                                    name="newsletter-consent"
+                                    type="checkbox"
+                                    class="mt-1 h-4 w-4 accent-brand-500"
+                                >
+
+                                <label
+                                    for="newsletter-consent"
+                                    class="text-sm leading-6 text-ink-soft"
+                                >
+                                    I would like to receive occasional
+                                    SHOTTIES community updates.
+                                </label>
+
+                            </div>
+
+
+                            <!-- Submit -->
+
+                            <button
+                                type="submit"
+                                class="btn-primary w-full sm:w-auto"
+                            >
+                                Send Message
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             QUICK LINKS
+             ================================================= -->
+
+        <section
+            aria-labelledby="quick-links-heading"
+            class="section-divider bg-brand-50"
+        >
+
+            <div class="section-container">
+
+                <div class="flex flex-col gap-8">
+
+                    <div class="flex flex-col gap-3">
+
+                        <p class="font-accent text-2xl text-brand-500">
+                            KEEP EXPLORING
+                        </p>
+
+                        <h2
+                            id="quick-links-heading"
+                            class="section-heading marker-underline"
+                        >
+                            4SHOME
+                        </h2>
+
+                    </div>
+
+
+                    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+
+                        <a
+                            href="./index.html#events"
+                            class="card group"
+                        >
+
+                            <h3 class="font-heading text-lg uppercase">
+                                Events
+                            </h3>
+
+                            <p class="mt-2 text-sm leading-6 text-ink-soft">
+                                See what's happening with SHOTTIES.
+                            </p>
+
+                            <span class="mt-4 block font-heading text-sm text-brand-500 group-hover:underline">
+                                View Events →
+                            </span>
+
+                        </a>
+
+
+                        <a
+                            href="./pricing.html"
+                            class="card-brand group"
+                        >
+
+                            <h3 class="font-heading text-lg uppercase">
+                                Membership
+                            </h3>
+
+                            <p class="mt-2 text-sm leading-6 text-ink-soft">
+                                Find the SHOTTIES membership for you.
+                            </p>
+
+                            <span class="mt-4 block font-heading text-sm text-brand-500 group-hover:underline">
+                                View Plans →
+                            </span>
+
+                        </a>
+
+
+                        <a
+                            href="./index.html#faq"
+                            class="card group"
+                        >
+
+                            <h3 class="font-heading text-lg uppercase">
+                                FAQ
+                            </h3>
+
+                            <p class="mt-2 text-sm leading-6 text-ink-soft">
+                                Find quick answers to common questions.
+                            </p>
+
+                            <span class="mt-4 block font-heading text-sm text-brand-500 group-hover:underline">
+                                Read FAQ →
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer class="border-t-2 border-ink bg-white">
+
+        <div class="mx-auto grid w-full max-w-7xl gap-10 px-5 py-12 sm:px-6 md:grid-cols-4 lg:px-8">
+
+
+            <!-- Brand -->
+
+            <div class="flex flex-col gap-3">
+
+                <p class="font-display text-2xl text-brand-500">
+                    SHOTTIES
+                </p>
+
+                <p class="text-sm leading-6 text-ink-soft">
+                    A home for SHOTTIES to connect, support LNGSHOT,
+                    and create unforgettable memories together.
+                </p>
+
+            </div>
+
+
+            <!-- Product -->
+
+            <nav aria-labelledby="footer-product-heading">
+
+                <h2
+                    id="footer-product-heading"
+                    class="mb-4 font-heading text-sm uppercase"
+                >
+                    Product
+                </h2>
+
+                <ul class="flex flex-col gap-2 text-sm text-ink-soft">
+
+                    <li>
+                        <a
+                            href="./index.html#members"
+                            class="hover:text-brand-500"
+                        >
+                            LNGSHOT
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./index.html#events"
+                            class="hover:text-brand-500"
+                        >
+                            Events
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./pricing.html"
+                            class="hover:text-brand-500"
+                        >
+                            Membership
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- Support -->
+
+            <nav aria-labelledby="footer-support-heading">
+
+                <h2
+                    id="footer-support-heading"
+                    class="mb-4 font-heading text-sm uppercase"
+                >
+                    Support
+                </h2>
+
+                <ul class="flex flex-col gap-2 text-sm text-ink-soft">
+
+                    <li>
+                        <a
+                            href="./index.html#faq"
+                            class="hover:text-brand-500"
+                        >
+                            FAQ
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./contact.html"
+                            class="hover:text-brand-500"
+                        >
+                            Contact
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./index.html#join"
+                            class="hover:text-brand-500"
+                        >
+                            Join SHOTTIES
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- Address -->
+
+            <div class="flex flex-col gap-3">
+
+                <h2 class="font-heading text-sm uppercase">
+                    Address
+                </h2>
+
+                <address class="not-italic text-sm leading-6 text-ink-soft">
+                    Ho Chi Minh City, Vietnam
+                    <br>
+                    4shome@shotties.vn
+                </address>
+
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <div class="border-t-2 border-ink px-5 py-5 text-center">
+
+            <p class="text-sm text-ink-soft">
+                © 2026 SHOTTIES. LNGSHOT fan community.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+     <button
+    id="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    aria-hidden="true"
+    class="back-to-top"
+>
+    ↑
+</button>
+
+    <script
+        type="module"
+        src="./src/main.js"
+    ></script>
+
+</body>
+
+</html>
