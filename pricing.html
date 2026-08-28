@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="SHOTTIES Membership — Choose the membership plan that fits you."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Tailwind CSS -->
+    <link
+        rel="stylesheet"
+        href="./dist/output.css"
+    >
+
+    <title>SHOTTIES — Membership Plans</title>
+</head>
+
+
+<body class="font-body antialiased">
+
+
+    <!-- =====================================================
+         HEADER / NAVIGATION
+         ===================================================== -->
+
+    <header class="sticky top-0 z-50 border-b-2 border-ink bg-white">
+
+        <nav
+            class="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-6 lg:px-8"
+            aria-label="Main navigation"
+        >
+
+            <!-- Logo -->
+
+            <a
+                href="./index.html"
+                class="shrink-0 font-display text-xl tracking-wide text-brand-500 sm:text-2xl"
+            >
+                4SHOME
+            </a>
+
+
+            <!-- Desktop navigation -->
+
+            <ul
+                class="hidden items-center gap-6 font-heading text-xs uppercase tracking-wide md:flex lg:gap-8"
+            >
+
+                <li>
+                    <a
+                        href="./index.html#members"
+                        class="transition hover:text-brand-500"
+                    >
+                        LNGSHOT
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./index.html#events"
+                        class="transition hover:text-brand-500"
+                    >
+                        ALBUM
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./pricing.html"
+                        class="text-brand-500 transition"
+                    >
+                        MEMBERSHIP
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./pricing.html"
+                        class="transition hover:text-brand-500"
+                    >
+                        4SHOBOIZ
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./contact.html"
+                        class="transition hover:text-brand-500"
+                    >
+                        CONTACT
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <!-- CTA -->
+
+            <a
+                href="#plans"
+                class="tag-sticker shrink-0 -rotate-2 text-sm"
+            >
+                JOIN SHOTTIES!
+            </a>  
+            <button
+                id="dark-mode-toggle"
+                type="button"
+                class="rounded-card border-2 border-ink px-3 py-2 font-heading text-sm uppercase"
+                aria-label="Toggle dark mode"
+                >
+                DARK
+            </button>
+             <!-- Mobile menu toggle -->  
+                <button  
+                    id="mobile-menu-toggle"  
+                    type="button"  
+                    class="rounded-card border-2 border-ink p-2 md:hidden"  
+                    aria-expanded="false"  
+                    aria-controls="mobile-menu"  
+                >  
+                    <span class="sr-only">Open main menu</span>  
+                    <svg  
+                        aria-hidden="true"  
+                        class="h-5 w-5"  
+                        viewBox="0 0 24 24"  
+                        fill="none"  
+                        stroke="currentColor"  
+                        stroke-width="2"  
+                        stroke-linecap="round"  
+                    >  
+                        <line x1="3" y1="6" x2="21" y2="6"></line>  
+                        <line x1="3" y1="12" x2="21" y2="12"></line>  
+                        <line x1="3" y1="18" x2="21" y2="18"></line>  
+                    </svg>  
+                </button>  
+            </div>  
+        </nav>  
+  
+        <!-- Mobile menu panel -->  
+        <div  
+            id="mobile-menu"  
+            class="mobile-menu border-t-2 border-ink bg-white md:hidden"  
+            hidden  
+        >  
+            <ul class="flex flex-col gap-1 px-5 py-4 font-heading text-sm uppercase tracking-wide">  
+                <li><a href="#members" class="mobile-menu-link">LNGSHOT</a></li>  
+                <li><a href="#events" class="mobile-menu-link">ALBUM</a></li>  
+                <li><a href="pricing.html" class="mobile-menu-link">4SHOBO SHOW</a></li>  
+                <li><a href="#community" class="mobile-menu-link">4SHOBOIZ</a></li>
+                <li><a href="contact.html" class="mobile-menu-link">CONTACT</a></li>
+            </ul>  
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+         ===================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             01. HERO
+             ================================================= -->
+
+        <section
+            id="pricing-hero"
+            aria-labelledby="pricing-hero-heading"
+            class="section-divider bg-ink text-white"
+        >
+
+            <div class="section-container">
+
+                <div class="mx-auto flex max-w-4xl flex-col items-center gap-5 text-center">
+
+                    <span class="tag-sticker rotate-2">
+                        !! PICK YOUR EXPERIENCE !!
+                    </span>
+
+
+                    <p class="font-accent text-2xl text-brand-300 sm:text-3xl">
+                        SUPPORT LNGSHOT YOUR WAY
+                    </p>
+
+
+                    <h1
+                        id="pricing-hero-heading"
+                        class="font-display text-5xl uppercase leading-none sm:text-6xl lg:text-7xl"
+                    >
+                        SHOTTIES
+                        <span class="text-brand-500">
+                            MEMBERSHIP
+                        </span>
+                    </h1>
+
+
+                    <p class="max-w-2xl text-base leading-7 text-white/75 sm:text-lg">
+                        Choose the plan that matches your SHOTTIES energy.
+                        Stay updated, join fan projects, and make more memories
+                        with the community.
+                    </p>
+
+
+                    <a
+                        href="#plans"
+                        class="btn-primary mt-2"
+                    >
+                        VIEW PLANS
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             02. PRICING PLANS
+             ================================================= -->
+
+        <section
+            id="plans"
+            aria-labelledby="plans-heading"
+            class="section-divider bg-brand-50"
+        >
+
+            <div class="section-container">
+
+                <div class="flex flex-col gap-10">
+
+
+                    <!-- Section heading -->
+
+                    <div class="flex flex-col items-center gap-3 text-center">
+
+                        <p class="font-accent text-2xl text-brand-500">
+                            FIND YOUR LEVEL
+                        </p>
+
+                        <h2
+                            id="plans-heading"
+                            class="section-heading marker-underline"
+                        >
+                            Choose Your Plan
+                        </h2>
+
+                        <p class="max-w-2xl text-sm leading-7 text-ink-soft">
+                            Every SHOTTIES membership gives you a place in the
+                            community. Upgrade anytime for more exclusive perks.
+                        </p>
+
+                    </div>
+                    <!-- Billing period switch --> <div class="flex items-center justify-center"> <button type="button" id="pricing-toggle" role="switch" aria-checked="false" class="pricing-switch" > <span class="pricing-switch-label"> Hàng tháng </span> <span class="pricing-switch-track" aria-hidden="true" > <span class="pricing-switch-thumb"></span> </span> <span class="pricing-switch-label"> Hàng năm <span class="pricing-switch-save"> tiết kiệm ~17% </span> </span> </button> </div>
+
+
+                    <!-- Pricing cards -->
+
+                    <div class="grid items-stretch gap-6 md:grid-cols-3">
+
+
+                        <!-- =================================================
+                             BASIC
+                             ================================================= -->
+
+                        <article class="card flex h-full flex-col gap-6">
+
+                            <div class="flex flex-col gap-3">
+
+                                <p class="font-accent text-xl text-brand-500">
+                                    START HERE
+                                </p>
+
+                                <h3 class="font-heading text-2xl uppercase">
+                                    Basic
+                                </h3>
+
+                                <p class="text-sm leading-6 text-ink-soft">
+                                    Stay connected with SHOTTIES and never miss
+                                    important LNGSHOT updates.
+                                </p>
+
+                                <p class="font-display text-5xl text-brand-500">
+                                    FREE
+                                </p>
+
+                            </div>
+
+
+                            <div class="h-px w-full bg-ink"></div>
+
+
+                            <ul class="flex flex-1 flex-col gap-3 text-sm text-ink-soft">
+
+                                <li>
+                                    ✓ Comeback updates
+                                </li>
+
+                                <li>
+                                    ✓ Event announcements
+                                </li>
+
+                                <li>
+                                    ✓ Community access
+                                </li>
+
+                                <li>
+                                    ✓ Fan content
+                                </li>
+
+                                <li>
+                                    ✓ Newsletter access
+                                </li>
+
+                            </ul>
+
+
+                            <a
+                                href="#signup"
+                                class="btn-outline mt-auto"
+                            >
+                                GET STARTED
+                            </a>
+
+                        </article>
+
+
+                        <!-- =================================================
+                             PLUS
+                             ================================================= -->
+
+                        <article class="card-brand flex h-full flex-col gap-6">
+
+                            <div class="flex flex-col gap-3">
+
+                                <span class="tag-sticker -rotate-2 text-sm">
+                                    MOST POPULAR
+                                </span>
+
+                                <p class="font-accent text-xl text-brand-500">
+                                    FOR DEDICATED FANS
+                                </p>
+
+                                <h3 class="font-heading text-2xl uppercase">
+                                    Plus
+                                </h3>
+
+                                <p class="text-sm leading-6 text-ink-soft">
+                                    Get more perks and stay closer to every
+                                    SHOTTIES project.
+                                </p>
+                                <p class="font-display text-5xl text-brand-500">
+    <span
+        class="price-amount"
+        data-monthly="129000"
+        data-yearly="1290000"
+    >
+        129.000 ₫
+    </span>
+
+    <span class="price-period font-body text-sm text-ink-soft">
+        / tháng
+    </span>
+</p>
+
+                                
+
+                            </div>
+
+
+                            <div class="h-px w-full bg-brand-500"></div>
+
+
+                            <ul class="flex flex-1 flex-col gap-3 text-sm text-ink-soft">
+
+                                <li>
+                                    ✓ Everything in Basic
+                                </li>
+
+                                <li>
+                                    ✓ Early event registration
+                                </li>
+
+                                <li>
+                                    ✓ Exclusive fan projects
+                                </li>
+
+                                <li>
+                                    ✓ Member-only updates
+                                </li>
+
+                                <li>
+                                    ✓ Digital membership badge
+                                </li>
+
+                            </ul>
+
+
+                            <a
+                                href="#signup"
+                                class="btn-primary mt-auto"
+                            >
+                                CHOOSE PLUS
+                            </a>
+
+                        </article>
+
+
+                        <!-- =================================================
+                             VIP
+                             ================================================= -->
+
+                        <article class="card flex h-full flex-col gap-6">
+
+                            <div class="flex flex-col gap-3">
+
+                                <p class="font-accent text-xl text-brand-500">
+                                    FULL EXPERIENCE
+                                </p>
+
+                                <h3 class="font-heading text-2xl uppercase">
+                                    VIP
+                                </h3>
+
+                                <p class="text-sm leading-6 text-ink-soft">
+                                    The ultimate SHOTTIES experience for fans
+                                    who want all available community perks.
+                                </p>
+
+                                <p class="font-display text-5xl text-brand-500">
+    <span
+        class="price-amount"
+        data-monthly="249000"
+        data-yearly="2490000"
+    >
+        249.000 ₫
+    </span>
+
+    <span class="price-period font-body text-sm text-ink-soft">
+        / tháng
+    </span>
+</p>
+
+                            </div>
+
+
+                            <div class="h-px w-full bg-ink"></div>
+
+
+                            <ul class="flex flex-1 flex-col gap-3 text-sm text-ink-soft">
+
+                                <li>
+                                    ✓ Everything in Plus
+                                </li>
+
+                                <li>
+                                    ✓ Priority event access
+                                </li>
+
+                                <li>
+                                    ✓ VIP fan projects
+                                </li>
+
+                                <li>
+                                    ✓ Exclusive community perks
+                                </li>
+
+                                <li>
+                                    ✓ Priority support
+                                </li>
+
+                            </ul>
+
+
+                            <a
+                                href="#signup"
+                                class="btn-outline mt-auto"
+                            >
+                                GO VIP
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             03. COMPARISON
+             ================================================= -->
+
+        <section
+            id="comparison"
+            aria-labelledby="comparison-heading"
+            class="section-divider bg-white"
+        >
+
+            <div class="section-container">
+
+                <div class="flex flex-col gap-10">
+
+
+                    <div class="flex flex-col gap-3">
+
+                        <p class="font-accent text-2xl text-brand-500">
+                            COMPARE THE PERKS
+                        </p>
+
+                        <h2
+                            id="comparison-heading"
+                            class="section-heading marker-underline"
+                        >
+                            What's Included?
+                        </h2>
+
+                    </div>
+
+
+                    <div class="overflow-x-auto rounded-card border-2 border-ink">
+
+                        <table class="w-full min-w-[640px] border-collapse text-left">
+
+                            <caption class="sr-only">
+                                Comparison of SHOTTIES membership plans
+                            </caption>
+
+
+                            <thead>
+
+                                <tr class="border-b-2 border-ink bg-brand-50">
+
+                                    <th
+                                        scope="col"
+                                        class="p-4 font-heading text-sm uppercase"
+                                    >
+                                        Benefits
+                                    </th>
+
+                                    <th
+                                        scope="col"
+                                        class="p-4 text-center font-heading text-sm uppercase"
+                                    >
+                                        Basic
+                                    </th>
+
+                                    <th
+                                        scope="col"
+                                        class="p-4 text-center font-heading text-sm uppercase"
+                                    >
+                                        Plus
+                                    </th>
+
+                                    <th
+                                        scope="col"
+                                        class="p-4 text-center font-heading text-sm uppercase"
+                                    >
+                                        VIP
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody>
+
+
+                                <tr class="border-b border-ink/20">
+
+                                    <th
+                                        scope="row"
+                                        class="p-4 text-sm font-medium"
+                                    >
+                                        Comeback updates
+                                    </th>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                </tr>
+
+
+                                <tr class="border-b border-ink/20">
+
+                                    <th
+                                        scope="row"
+                                        class="p-4 text-sm font-medium"
+                                    >
+                                        Community access
+                                    </th>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                </tr>
+
+
+                                <tr class="border-b border-ink/20">
+
+                                    <th
+                                        scope="row"
+                                        class="p-4 text-sm font-medium"
+                                    >
+                                        Early event registration
+                                    </th>
+
+                                    <td class="p-4 text-center">
+                                        —
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                </tr>
+
+
+                                <tr class="border-b border-ink/20">
+
+                                    <th
+                                        scope="row"
+                                        class="p-4 text-sm font-medium"
+                                    >
+                                        Exclusive fan projects
+                                    </th>
+
+                                    <td class="p-4 text-center">
+                                        —
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                </tr>
+
+
+                                <tr>
+
+                                    <th
+                                        scope="row"
+                                        class="p-4 text-sm font-medium"
+                                    >
+                                        Priority event access
+                                    </th>
+
+                                    <td class="p-4 text-center">
+                                        —
+                                    </td>
+
+                                    <td class="p-4 text-center">
+                                        —
+                                    </td>
+
+                                    <td class="p-4 text-center text-brand-500">
+                                        ✓
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             04. WHY JOIN
+             ================================================= -->
+
+        <section
+            id="benefits"
+            aria-labelledby="benefits-heading"
+            class="section-divider bg-brand-50"
+        >
+
+            <div class="section-container">
+
+                <div class="flex flex-col gap-10">
+
+
+                    <div class="flex flex-col gap-3">
+
+                        <p class="font-accent text-2xl text-brand-500">
+                            MORE THAN A MEMBERSHIP
+                        </p>
+
+                        <h2
+                            id="benefits-heading"
+                            class="section-heading marker-underline"
+                        >
+                            Why Join SHOTTIES?
+                        </h2>
+
+                    </div>
+
+
+                    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+
+                        <article class="card">
+
+                            <span class="font-display text-4xl text-brand-500">
+                                01
+                            </span>
+
+                            <h3 class="mt-5 font-heading text-lg uppercase">
+                                Stay Updated
+                            </h3>
+
+                            <p class="mt-3 text-sm leading-6 text-ink-soft">
+                                Keep up with comebacks, events, livestreams,
+                                and community announcements.
+                            </p>
+
+                        </article>
+
+
+                        <article class="card">
+
+                            <span class="font-display text-4xl text-brand-500">
+                                02
+                            </span>
+
+                            <h3 class="mt-5 font-heading text-lg uppercase">
+                                Meet Fans
+                            </h3>
+
+                            <p class="mt-3 text-sm leading-6 text-ink-soft">
+                                Connect with SHOTTIES who share the same love
+                                for LNGSHOT.
+                            </p>
+
+                        </article>
+
+
+                        <article class="card">
+
+                            <span class="font-display text-4xl text-brand-500">
+                                03
+                            </span>
+
+                            <h3 class="mt-5 font-heading text-lg uppercase">
+                                Fan Projects
+                            </h3>
+
+                            <p class="mt-3 text-sm leading-6 text-ink-soft">
+                                Take part in birthday projects, streaming
+                                parties, and special events.
+                            </p>
+
+                        </article>
+
+
+                        <article class="card">
+
+                            <span class="font-display text-4xl text-brand-500">
+                                04
+                            </span>
+
+                            <h3 class="mt-5 font-heading text-lg uppercase">
+                                Make Memories
+                            </h3>
+
+                            <p class="mt-3 text-sm leading-6 text-ink-soft">
+                                Turn every comeback and every event into
+                                something worth remembering.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             05. SIGN UP FORM
+             ================================================= -->
+
+        <section
+            id="signup"
+            aria-labelledby="signup-heading"
+            class="section-divider bg-ink text-white"
+        >
+
+            <div class="section-container">
+
+                <div class="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-start lg:gap-16">
+
+
+                    <!-- Form intro -->
+
+                    <div class="flex flex-col gap-4">
+
+                        <p class="font-accent text-2xl text-brand-300">
+                            READY TO JOIN?
+                        </p>
+
+                        <h2
+                            id="signup-heading"
+                            class="font-heading text-4xl uppercase leading-tight sm:text-5xl"
+                        >
+                            Become a SHOTTIE
+                        </h2>
+
+                        <p class="text-sm leading-7 text-white/70">
+                            Fill in your information and choose your
+                            membership plan. You can change your plan later.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Form -->
+
+                    <form
+                        action="#"
+                        method="post"
+                        class="card flex flex-col gap-5 bg-white text-ink"
+                    >
+
+
+                        <!-- Name -->
+
+                        <div>
+
+                            <label
+                                for="name"
+                                class="mb-2 block font-heading text-sm uppercase"
+                            >
+                                Full name
+                            </label>
+
+                            <input
+                                id="name"
+                                name="name"
+                                type="text"
+                                autocomplete="name"
+                                required
+                                class="form-input"
+                            >
+
+                        </div>
+
+
+                        <!-- Email -->
+
+                        <div>
+
+                            <label
+                                for="membership-email"
+                                class="mb-2 block font-heading text-sm uppercase"
+                            >
+                                Email address
+                            </label>
+
+                            <input
+                                id="membership-email"
+                                name="email"
+                                type="email"
+                                autocomplete="email"
+                                required
+                                class="form-input"
+                            >
+
+                        </div>
+
+
+                        <!-- Plan -->
+
+                        <div>
+
+                            <label
+                                for="plan"
+                                class="mb-2 block font-heading text-sm uppercase"
+                            >
+                                Choose membership
+                            </label>
+
+                            <select
+                                id="plan"
+                                name="plan"
+                                required
+                                class="form-input"
+                            >
+
+                                <option value="">
+                                    Select a plan
+                                </option>
+
+                                <option value="basic">
+                                    Basic — Free
+                                </option>
+
+                                <option value="plus">
+                                    Plus — $5 / month
+                                </option>
+
+                                <option value="vip">
+                                    VIP — $10 / month
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Message -->
+
+                        <div>
+
+                            <label
+                                for="message"
+                                class="mb-2 block font-heading text-sm uppercase"
+                            >
+                                Why do you love LNGSHOT?
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="4"
+                                class="form-input resize-y"
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- Terms -->
+
+                        <div class="flex items-start gap-3">
+
+                            <input
+                                id="terms"
+                                name="terms"
+                                type="checkbox"
+                                required
+                                class="mt-1 h-4 w-4 accent-brand-500"
+                            >
+
+                            <label
+                                for="terms"
+                                class="text-sm leading-6 text-ink-soft"
+                            >
+                                I agree to join the SHOTTIES community and
+                                receive membership updates.
+                            </label>
+
+                        </div>
+
+
+                        <!-- Submit -->
+
+                        <button
+                            type="submit"
+                            class="btn-primary w-full"
+                        >
+                            JOIN SHOTTIES
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             06. FAQ
+             ================================================= -->
+
+        <section
+            id="faq"
+            aria-labelledby="faq-heading"
+            class="section-divider bg-white"
+        >
+
+            <div class="section-container">
+
+                <div class="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
+
+
+                    <div class="flex flex-col gap-3">
+
+                        <p class="font-accent text-2xl text-brand-500">
+                            GOT QUESTIONS?
+                        </p>
+
+                        <h2
+                            id="faq-heading"
+                            class="section-heading marker-underline"
+                        >
+                            Membership FAQ
+                        </h2>
+
+                    </div>
+
+
+                    <div class="divide-y-2 divide-ink border-y-2 border-ink">
+
+
+                        <details class="group py-5">
+
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-heading text-base uppercase sm:text-lg">
+
+                                <span>
+                                    Can I join for free?
+                                </span>
+
+                                <span class="shrink-0 text-2xl text-brand-500 transition group-open:rotate-45">
+                                    +
+                                </span>
+
+                            </summary>
+
+                            <p class="mt-4 text-sm leading-7 text-ink-soft">
+                                Yes. Basic membership is completely free and
+                                gives you access to the SHOTTIES community.
+                            </p>
+
+                        </details>
+
+
+                        <details class="group py-5">
+
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-heading text-base uppercase sm:text-lg">
+
+                                <span>
+                                    Can I change my membership later?
+                                </span>
+
+                                <span class="shrink-0 text-2xl text-brand-500 transition group-open:rotate-45">
+                                    +
+                                </span>
+
+                            </summary>
+
+                            <p class="mt-4 text-sm leading-7 text-ink-soft">
+                                Yes. You can upgrade or change your membership
+                                whenever you want.
+                            </p>
+
+                        </details>
+
+
+                        <details class="group py-5">
+
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-heading text-base uppercase sm:text-lg">
+
+                                <span>
+                                    What payment methods are supported?
+                                </span>
+
+                                <span class="shrink-0 text-2xl text-brand-500 transition group-open:rotate-45">
+                                    +
+                                </span>
+
+                            </summary>
+
+                            <p class="mt-4 text-sm leading-7 text-ink-soft">
+                                Payment options will be provided during the
+                                membership checkout process.
+                            </p>
+
+                        </details>
+
+
+                        <details class="group py-5">
+
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-heading text-base uppercase sm:text-lg">
+
+                                <span>
+                                    Can I cancel my membership?
+                                </span>
+
+                                <span class="shrink-0 text-2xl text-brand-500 transition group-open:rotate-45">
+                                    +
+                                </span>
+
+                            </summary>
+
+                            <p class="mt-4 text-sm leading-7 text-ink-soft">
+                                Yes. You can manage or cancel your membership
+                                at any time.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             07. CTA
+             ================================================= -->
+
+        <section
+            id="final-cta"
+            aria-labelledby="final-cta-heading"
+            class="bg-brand-500 text-white"
+        >
+
+            <div class="section-container">
+
+                <div class="mx-auto flex max-w-3xl flex-col items-center gap-5 text-center">
+
+                    <p class="font-accent text-2xl text-white">
+                        IT'S LNGSHOT 4SHOOOO!!
+                    </p>
+
+                    <h2
+                        id="final-cta-heading"
+                        class="font-display text-4xl uppercase leading-tight sm:text-5xl lg:text-6xl"
+                    >
+                        PLACE 4 SHOTTIES
+                    </h2>
+
+                    <p class="max-w-xl text-sm leading-7 text-white/85">
+                        Find your people. Support your boiz.
+                        Make every comeback unforgettable.
+                    </p>
+
+                    <a
+                        href="#signup"
+                        class="inline-flex items-center justify-center rounded-card border-2 border-white bg-white px-6 py-3 font-heading text-sm uppercase tracking-wide text-brand-500 transition-all duration-200 hover:bg-ink hover:text-white"
+                    >
+                        JOIN THE COMMUNITY
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer class="border-t-2 border-ink bg-white">
+
+        <div class="mx-auto grid w-full max-w-7xl gap-10 px-5 py-12 sm:px-6 md:grid-cols-4 lg:px-8">
+
+
+            <!-- Brand -->
+
+            <div class="flex flex-col gap-3">
+
+                <p class="font-display text-2xl text-brand-500">
+                    SHOTTIES
+                </p>
+
+                <p class="text-sm leading-6 text-ink-soft">
+                    A home for SHOTTIES to connect, support LNGSHOT,
+                    and create unforgettable memories together.
+                </p>
+
+            </div>
+
+
+            <!-- Product -->
+
+            <nav aria-labelledby="footer-product-heading">
+
+                <h2
+                    id="footer-product-heading"
+                    class="mb-4 font-heading text-sm uppercase"
+                >
+                    Product
+                </h2>
+
+                <ul class="flex flex-col gap-2 text-sm text-ink-soft">
+
+                    <li>
+                        <a
+                            href="./index.html#members"
+                            class="hover:text-brand-500"
+                        >
+                            LNGSHOT
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./index.html#events"
+                            class="hover:text-brand-500"
+                        >
+                            Events
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./pricing.html"
+                            class="hover:text-brand-500"
+                        >
+                            Membership
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- Support -->
+
+            <nav aria-labelledby="footer-support-heading">
+
+                <h2
+                    id="footer-support-heading"
+                    class="mb-4 font-heading text-sm uppercase"
+                >
+                    Support
+                </h2>
+
+                <ul class="flex flex-col gap-2 text-sm text-ink-soft">
+
+                    <li>
+                        <a
+                            href="./index.html#faq"
+                            class="hover:text-brand-500"
+                        >
+                            FAQ
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./index.html#contact"
+                            class="hover:text-brand-500"
+                        >
+                            Contact
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="./index.html#join"
+                            class="hover:text-brand-500"
+                        >
+                            Join SHOTTIES
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- Contact -->
+
+            <div class="flex flex-col gap-3">
+
+                <h2 class="font-heading text-sm uppercase">
+                    Contact
+                </h2>
+
+                <address class="not-italic text-sm leading-6 text-ink-soft">
+                    Ho Chi Minh City, Vietnam
+                    <br>
+                    4shome@shotties.vn
+                </address>
+
+            </div>
+
+        </div>
+
+
+        <!-- Copyright -->
+
+        <div class="border-t-2 border-ink px-5 py-5 text-center">
+
+            <p class="text-sm text-ink-soft">
+                © 2026 SHOTTIES. LNGSHOT fan community.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         ===================================================== -->
+<button
+    id="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    aria-hidden="true"
+    class="back-to-top"
+>
+    ↑
+</button>
+    <script
+        type="module"
+        src="./src/main.js"
+    ></script>
+</body>
+
+</html>

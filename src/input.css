@@ -1,0 +1,981 @@
+@import "tailwindcss";
+
+/* =========================================================
+   1. DESIGN TOKENS
+   ========================================================= */
+
+@theme {
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+
+    --color-ink: #0A0A0A;
+    --color-ink-soft: #4B4B4B;
+
+    --color-brand-50: #FFF7F7;
+    --color-brand-100: #FFE5E3;
+    --color-brand-200: #FFB8B4;
+    --color-brand-300: #FF7770;
+    --color-brand-400: #FF3B32;
+    --color-brand-500: #E10600;
+    --color-brand-600: #C10500;
+    --color-brand-700: #A00400;
+    --color-brand-800: #780300;
+    --color-brand-900: #4D0200;
+
+    --font-display: "Permanent Marker", system-ui, sans-serif;
+    --font-heading: "Chakra Petch", system-ui, sans-serif;
+    --font-accent: "Caveat", system-ui, sans-serif;
+    --font-body: "Space Grotesk", system-ui, sans-serif;
+
+    --radius-card: 0.875rem;
+}
+
+/* =========================================================
+   2. THEME TOKENS
+   ========================================================= */
+
+:root {
+    --page-bg: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-soft: #FFF7F7;
+
+    --text-main: #0A0A0A;
+    --text-soft: #4B4B4B;
+
+    --border-main: #0A0A0A;
+
+    --hero-bg: #0A0A0A;
+    --hero-text: #FFFFFF;
+
+    --input-bg: #FFFFFF;
+    --input-border: #0A0A0A;
+    --placeholder-text: #4B4B4B;
+}
+
+/* =========================================================
+   3. DARK THEME
+   ========================================================= */
+
+.dark {
+    --page-bg: #0A0A0A;
+    --surface: #151515;
+    --surface-soft: #1E0808;
+
+    --text-main: #FFFFFF;
+    --text-soft: #CFCFCF;
+
+    --border-main: #FFFFFF;
+
+    --hero-bg: #000000;
+    --hero-text: #FFFFFF;
+
+    --input-bg: #151515;
+    --input-border: #FFFFFF;
+    --placeholder-text: #AAAAAA;
+}
+
+/* =========================================================
+   4. BASE
+   ========================================================= */
+
+@layer base {
+
+    html {
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+    }
+
+    body {
+        margin: 0;
+        min-width: 320px;
+        overflow-x: hidden;
+
+        background-color: var(--page-bg);
+        color: var(--text-main);
+
+        font-family: var(--font-body);
+
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    img,
+    svg,
+    video {
+        display: block;
+        max-width: 100%;
+    }
+
+    img {
+        height: auto;
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+        font: inherit;
+    }
+
+    button {
+        cursor: pointer;
+    }
+
+    ::selection {
+        background: var(--color-brand-500);
+        color: white;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible,
+    summary:focus-visible {
+        outline: 3px solid var(--color-brand-400);
+        outline-offset: 3px;
+        border-radius: 0.25rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        html {
+            scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+    }
+}
+
+/* =========================================================
+   5. COMPONENTS
+   ========================================================= */
+
+@layer components {
+
+    .tag-sticker {
+        @apply inline-flex items-center gap-2 rounded-card border-2 border-dashed border-ink bg-white px-4 py-1.5 font-accent text-lg leading-none text-ink;
+
+        box-shadow: 3px 3px 0 var(--color-ink);
+        width: fit-content;
+    }
+
+    .marker-underline {
+        @apply relative inline-block;
+        z-index: 0;
+    }
+
+    .marker-underline::after {
+        content: "";
+
+        @apply absolute left-0 bottom-0 h-2 w-full -rotate-1 bg-brand-400;
+
+        z-index: -1;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-card bg-brand-500 px-6 py-3 font-heading text-sm uppercase tracking-wide text-white transition-all duration-200;
+
+        box-shadow: 3px 3px 0 var(--color-ink);
+    }
+
+    .btn-primary:hover {
+        @apply bg-brand-600;
+
+        transform: translate(-1px, -1px);
+        box-shadow: 5px 5px 0 var(--color-ink);
+    }
+
+    .btn-primary:active {
+        transform: translate(2px, 2px);
+        box-shadow: 1px 1px 0 var(--color-ink);
+    }
+
+    .btn-outline {
+        @apply inline-flex items-center justify-center rounded-card border-2 border-ink bg-transparent px-6 py-3 font-heading text-sm uppercase tracking-wide text-ink transition-all duration-200;
+    }
+
+    .btn-outline:hover {
+        @apply bg-ink text-white;
+    }
+
+    .card {
+        @apply rounded-card border-2 border-ink bg-white p-5 transition-all duration-200;
+    }
+
+    .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 4px 4px 0 var(--color-ink);
+    }
+
+    .card-brand {
+        @apply rounded-card border-2 border-brand-500 bg-white p-6 transition-all duration-200;
+    }
+
+    .card-brand:hover {
+        box-shadow: 4px 4px 0 var(--color-brand-500);
+    }
+
+    .section-container {
+        @apply mx-auto w-full max-w-7xl px-5 py-16;
+    }
+
+    .section-heading {
+        @apply font-heading text-3xl uppercase leading-tight sm:text-4xl lg:text-5xl;
+    }
+
+    .form-input {
+        @apply w-full rounded-card border-2 border-ink bg-white px-4 py-3 text-sm text-ink outline-none transition-all duration-200;
+    }
+
+    .form-input::placeholder {
+        @apply text-ink-soft;
+    }
+
+    .form-input:focus {
+        @apply border-brand-500;
+
+        box-shadow: 0 0 0 3px var(--color-brand-200);
+    }
+
+    .section-divider {
+        @apply border-b-2 border-ink;
+    }
+}
+
+/* =========================================================
+   6. RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 374px) {
+
+    .tag-sticker {
+        @apply px-3 py-1 text-base;
+    }
+
+    .marker-underline::after {
+        height: 0.35rem;
+    }
+}
+
+@media (min-width: 768px) {
+
+    .section-container {
+        @apply px-6 py-20;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .section-container {
+        @apply px-8 py-24;
+    }
+}
+
+@media (min-width: 1280px) {
+
+    .section-container {
+        @apply px-6 py-28;
+    }
+}
+
+/* =========================================================
+   7. DARK MODE
+   ========================================================= */
+
+.dark body {
+    background-color: var(--page-bg);
+    color: var(--text-main);
+}
+
+/* Header */
+
+.dark header {
+    background-color: var(--surface);
+    color: var(--text-main);
+    border-color: var(--border-main);
+}
+
+.dark header nav a {
+    color: var(--text-main);
+}
+
+.dark header nav a:hover {
+    color: var(--color-brand-400);
+}
+
+/* Dark button */
+
+.dark #dark-mode-toggle {
+    border-color: var(--border-main);
+    color: var(--text-main);
+    background-color: var(--surface);
+}
+
+.dark #dark-mode-toggle:hover {
+    background-color: var(--text-main);
+    color: var(--page-bg);
+}
+
+/* Mobile menu */
+
+.dark .mobile-menu {
+    background-color: var(--surface);
+    color: var(--text-main);
+}
+
+.dark .mobile-menu-link {
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+/* White sections */
+
+.dark section.bg-white,
+.dark footer.bg-white {
+    background-color: var(--surface);
+    color: var(--text-main);
+}
+
+/* Brand sections */
+
+.dark section.bg-brand-50 {
+    background-color: var(--surface-soft);
+    color: var(--text-main);
+}
+
+/* Cards */
+
+.dark .card,
+.dark .card-brand,
+.dark article,
+.dark figure {
+    background-color: var(--surface);
+    color: var(--text-main);
+}
+
+/* Text */
+
+.dark .text-ink {
+    color: var(--text-main);
+}
+
+.dark .text-ink-soft {
+    color: var(--text-soft);
+}
+
+/* Borders */
+
+.dark .border-ink {
+    border-color: var(--border-main);
+}
+
+.dark .border-b-2 {
+    border-color: var(--border-main);
+}
+
+.dark .border-t-2 {
+    border-color: var(--border-main);
+}
+
+/* Outline button */
+
+.dark .btn-outline {
+    border-color: white;
+    color: white;
+}
+
+.dark .btn-outline:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Sticker */
+
+.dark .tag-sticker {
+    background-color: var(--surface);
+    border-color: white;
+    color: white;
+
+    box-shadow: 3px 3px 0 white;
+}
+
+/* Forms */
+
+.dark .form-input,
+.dark input,
+.dark textarea,
+.dark select {
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-main);
+}
+
+.dark .form-input::placeholder,
+.dark input::placeholder,
+.dark textarea::placeholder {
+    color: var(--placeholder-text);
+}
+
+/* =========================================================
+   8. NAVIGATION
+   ========================================================= */
+
+nav a {
+    transition:
+        color 0.2s ease,
+        opacity 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--color-brand-500);
+}
+
+@media (max-width: 767px) {
+
+    header nav {
+        gap: 1rem;
+    }
+
+    header nav > a:last-child {
+        font-size: 0.875rem;
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+}
+
+/* =========================================================
+   9. HERO
+   ========================================================= */
+
+#hero {
+    min-height: auto;
+}
+
+#hero h1 {
+    max-width: 900px;
+    overflow-wrap: anywhere;
+}
+
+#hero p {
+    line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+
+    #hero {
+        min-height: 650px;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    #hero {
+        min-height: 720px;
+    }
+}
+
+/* =========================================================
+   10. IMAGES
+   ========================================================= */
+
+.aspect-square {
+    overflow: hidden;
+}
+
+.aspect-square img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* =========================================================
+   11. FAQ
+   ========================================================= */
+
+details summary {
+    cursor: pointer;
+    user-select: none;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details[open] summary {
+    color: var(--color-brand-500);
+}
+
+details p {
+    line-height: 1.7;
+}
+
+/* =========================================================
+   12. FORMS
+   ========================================================= */
+
+label {
+    line-height: 1.4;
+}
+
+input,
+textarea,
+select {
+    max-width: 100%;
+}
+
+form {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* =========================================================
+   13. MOBILE
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+    section > div {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: clamp(2.5rem, 11vw, 4rem);
+        line-height: 1.05;
+    }
+
+    h2 {
+        line-height: 1.1;
+    }
+
+    h3 {
+        line-height: 1.25;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+}
+
+/* =========================================================
+   14. DESKTOP TYPOGRAPHY
+   ========================================================= */
+
+@media (min-width: 1024px) {
+
+    h1 {
+        letter-spacing: 0.01em;
+    }
+
+    h2 {
+        letter-spacing: 0.01em;
+    }
+}
+
+/* =========================================================
+   15. SAFE MOBILE WIDTH
+   ========================================================= */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+}
+
+main,
+header,
+footer,
+section {
+    max-width: 100%;
+}
+
+ul,
+ol {
+    max-width: 100%;
+}
+
+pre,
+code {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* =========================================================
+   16. ACCESSIBILITY
+   ========================================================= */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* =========================================================
+   17. MOBILE MENU
+   ========================================================= */
+
+#mobile-menu-toggle {
+    background-color: var(--surface);
+    color: var(--text-main);
+}
+
+.mobile-menu {
+    background-color: var(--surface);
+}
+
+.mobile-menu[hidden] {
+    display: none;
+}
+
+.mobile-menu-link {
+    display: block;
+    padding: 0.75rem 0.25rem;
+    border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+}
+
+.mobile-menu-link:hover,
+.mobile-menu-link:focus-visible {
+    color: var(--color-brand-500);
+}
+
+/* =========================================================
+   18. NAVBAR SCROLL STATE
+   ========================================================= */
+
+header {
+    transition:
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+header.is-scrolled {
+    box-shadow: 0 4px 0 0 var(--border-main, var(--color-ink));
+}
+
+/* =========================================================
+   19. PRICING SWITCH
+   ========================================================= */
+
+.pricing-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    background: transparent;
+    border: none;
+
+    padding: 0.25rem;
+
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+
+    color: var(--text-main);
+}
+
+.pricing-switch-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.2;
+}
+
+.pricing-switch-save {
+    font-family: var(--font-body);
+    text-transform: none;
+    font-size: 0.7rem;
+
+    color: var(--color-brand-500);
+    letter-spacing: normal;
+}
+
+.pricing-switch-track {
+    position: relative;
+
+    width: 48px;
+    height: 26px;
+
+    border-radius: 999px;
+    border: 2px solid var(--border-main);
+
+    background-color: var(--surface);
+
+    transition: background-color 0.2s ease;
+
+    flex-shrink: 0;
+}
+
+.pricing-switch-thumb {
+    position: absolute;
+
+    top: 2px;
+    left: 2px;
+
+    width: 18px;
+    height: 18px;
+
+    border-radius: 999px;
+
+    background-color: var(--color-brand-500);
+
+    transition: transform 0.2s ease;
+}
+
+.pricing-switch[aria-checked="true"] .pricing-switch-thumb {
+    transform: translateX(20px);
+}
+
+.pricing-switch[aria-checked="true"] .pricing-switch-track {
+    background-color: var(--color-brand-100);
+}
+
+/* =========================================================
+   20. TESTIMONIAL SLIDER
+   ========================================================= */
+
+.testimonial-slider {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.testimonial-slider__viewport {
+    overflow: hidden;
+    width: 100%;
+}
+
+.testimonial-slider__track {
+    display: flex;
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+
+    transition: transform 0.35s ease;
+
+    will-change: transform;
+}
+
+.testimonial-slider__slide {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0 0.25rem;
+}
+
+.testimonial-slider__slide .card {
+    min-height: 100%;
+}
+
+.testimonial-slider__controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.testimonial-slider__btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 999px;
+
+    border: 2px solid var(--border-main);
+
+    background-color: var(--surface);
+
+    color: var(--text-main);
+
+    font-size: 1.25rem;
+    line-height: 1;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.testimonial-slider__btn:hover {
+    background-color: var(--color-brand-500);
+    color: #FFFFFF;
+    border-color: var(--color-brand-500);
+}
+
+.testimonial-slider__dots {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.testimonial-slider__dot {
+    width: 10px;
+    height: 10px;
+
+    border-radius: 999px;
+
+    border: 2px solid var(--border-main);
+
+    background-color: transparent;
+
+    padding: 0;
+}
+
+.testimonial-slider__dot[aria-selected="true"] {
+    background-color: var(--color-brand-500);
+    border-color: var(--color-brand-500);
+}
+
+@media (min-width: 768px) {
+
+    .testimonial-slider__slide {
+        flex-basis: 100%;
+    }
+}
+
+/* =========================================================
+   21. SCROLL REVEAL
+   ========================================================= */
+
+.reveal {
+    opacity: 0;
+
+    transform: translateY(28px);
+
+    transition:
+        opacity 0.6s ease,
+        transform 0.6s ease;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* =========================================================
+   22. PRINT
+   ========================================================= */
+
+@media print {
+
+    header,
+    footer {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+}
+ /* =========================================================
+   23. BACK TO TOP
+   ========================================================= */
+
+.back-to-top {
+    position: fixed;
+
+    right: 1.5rem;
+    bottom: 1.5rem;
+
+    z-index: 50;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 52px;
+    height: 52px;
+
+    border: 2px solid #000000;
+    border-radius: 9999px;
+
+    background-color: #000000;
+    color: #FFFFFF;
+
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(12px);
+
+    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.25);
+
+    transition:
+        opacity 0.2s ease,
+        visibility 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.back-to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    transform: translateY(-2px);
+    box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.3);
+}
+
+.back-to-top:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 374px) {
+
+    .back-to-top {
+        right: 1rem;
+        bottom: 1rem;
+
+        width: 46px;
+        height: 46px;
+
+        font-size: 1.25rem;
+    }
+}
